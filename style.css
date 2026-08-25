@@ -1,0 +1,108 @@
+/* font-family: 'Roboto', sans-serif; */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+    outline: none;
+}
+
+body {
+    background-color: #B1D2C8;
+}
+
+.logo {
+    width: 300px;
+    justify-content: center;
+    margin-top: 50px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+main {
+    width: 400px;
+    background-color: #fff;
+    border-radius: 10px;
+    margin: 50px auto;
+    padding: 40px;
+}
+
+label {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 14px;
+    color: #777777;
+}
+
+select {
+    width: 100%;
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding: 0 10px;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+input {
+    width: 100%;
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding: 0 10px;
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+}
+
+button {
+    width: 100%;
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+    background-color: #ec7f02;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+
+}
+
+button:hover {
+    background-color: #d96e02;
+}
+
+button:active {
+    background-color: #c35c02;
+}
+
+section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.conversion-icon {
+    width: 100px;
+    margin:0 auto;
+}
+
+.currency-name {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 14px;
+    color: #777777;
+}
+
+.currency-value,
+.currency-value-to-convert {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    color: #333;
+}
